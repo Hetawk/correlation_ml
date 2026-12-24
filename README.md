@@ -1,5 +1,7 @@
 # CSA Cement ML Correlation Analysis
 
+![Preview of correlation_ml](docs/preview.webp)
+
 A modular Python system for analyzing slump and penetration resistance in CSA cement mixtures using machine learning.
 
 ## Quick Start
